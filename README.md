@@ -1,6 +1,6 @@
 Student Management System
 
-Project Status: Initial
+Project Status: Reviewed
 
 This project manages student records.
 
